@@ -1,0 +1,6 @@
+{
+  "name": "DESI FIRE: Battlegrounds",
+  "description": "High-speed 2.5D island battle royale shooter featuring airplane drops, parachute landing, shrinking safe zones, loot, smart AI bots, Gloo Walls, and mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
